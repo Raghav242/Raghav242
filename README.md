@@ -41,7 +41,7 @@ I enjoy solving problems at the intersection of **distributed systems, software 
 | **[LedgerFlow AI](https://github.com/Raghav242/LedgerAI)** | Distributed payments backend with ACID double-entry transactions, durable idempotency, transactional outbox, and asynchronous anomaly detection. Built with FastAPI, PostgreSQL, Redis, RabbitMQ, and NGINX. |
 | **[Daybook](https://github.com/Raghav242/daybook)** · [Live demo](https://daybook-u91p.onrender.com/) | AI-powered productivity and personal finance platform with task management, budgeting, recurring bills, and contextual LLM insights over isolated user data. Built with React, FastAPI, PostgreSQL, and Ollama/Groq. |
 | **[PlanVoyage](https://github.com/Raghav242/PlanVoyage)** · [Live demo](https://planvoyage-phi.vercel.app/) | Full-stack travel planning platform with location discovery, personalized itineraries, and secure authentication. Built with React, Express, PostgreSQL, and AWS. |
-| **[ImageEditingApp](https://github.com/Raghav242/ImageEditingApp)** | Java image processing application with MVC architecture, a Swing GUI, filters, compression, color correction, and scripted batch processing. |
+| **[OrderStream](https://github.com/Raghav242/OrderStream)** | Event-driven order processing system built with Java, Spring Boot, and Apache Kafka, designed for scalable asynchronous workflows, Saga compensation, idempotent consumers, and reliable event delivery. |
 
 ## Engineering experience
 
